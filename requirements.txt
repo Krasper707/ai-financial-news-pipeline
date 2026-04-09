@@ -1,0 +1,13 @@
+requests
+feedparser
+openai
+pandas
+psycopg2-binary
+pgvector
+sqlalchemy
+dotenv
+bs4
+pydantic
+torch
+transformers
+sentence-transformers

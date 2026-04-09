@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+venv/
+.env
+
+# Data Layers (Keep the folders, ignore the files)
+data/**
+news_data/**
+!data/
+!news_data/
+
+# OS files
+.DS_Store
+Thumbs.db
